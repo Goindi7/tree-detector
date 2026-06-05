@@ -1,0 +1,69 @@
+{% extends "base.html" %} {% block content %}
+
+<div class="mid-back">
+    <div class="image"></div>
+    <h1>RAGA</h1>
+    <h4>Pollution, Pollution, Tree is the Solution.</h4>
+
+    <div>
+        <form id="upload-file" method="post" enctype="multipart/form-data">
+            <label for="imageUpload" class="upload-label">
+                Choose Image
+            </label>
+            <input type="file" name="file" id="imageUpload" accept=".png, .jpg, .jpeg">
+        </form>
+
+        <div class="image-section" style="display:none;">
+            <div class="img-preview">
+                <div id="imagePreview">
+                </div>
+            </div>
+            <div>
+                <button type="button" class="btn btn-primary btn-lg " id="btn-predict">Predict!</button>
+            </div>
+        </div>
+
+        <div class="loader" style="display:none;"></div>
+
+        <h3 id="result">
+            <span> </span>
+        </h3>
+
+    </div>
+</div>
+<div class="under100">
+    <h1>Knowledge[Tree]</h1>
+    <div class="eventcards01">
+        <div class="eventcards1">
+            <a href = "https://www.nationalgeographic.com/science/article/tree-leaves-keep-the-same-temperature-from-tundra-to-tropics" ><h2>Temperature</h2></a>
+        </div>
+        <div class="eventcards2">
+            <a href = "https://www.cropsreview.com/light-intensity/" ><h2>Sunlight Intensity</h2></a>
+        </div>
+        <div class="eventcards3">
+            <a href = "https://pubmed.ncbi.nlm.nih.gov/33743068/" ><h2>Water\Precipitation</h2></a>
+        </div>
+    </div>
+    <br> <br>
+    <div class="eventcards02">
+        <div class="eventcards4">
+            <a href = "https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/tree-nutrition" ><h2>Nutrition</h2></a>
+        </div>
+        <div class="eventcards5">
+            <a href = "https://www.treeserviceslittlerock.net/best-soil-for-planting-trees/" ><h2>Soil</h2></a>
+        </div>
+        <div class="eventcards6">
+            <a href = "https://www.gardenersnet.com/atoz/ph-bushes-trees.htm" ><h2>PH of Soil</h2></a>
+        </div>
+    </div>
+</div>
+<div class="footer">
+    <h3>Copyright</h3>
+    <h3>Privacy Policy</h3>
+    <h3>Terms & Condition</h3>
+    <h3>Contact Us</h3>
+    <h3>E-mail</h3>
+    <h3>Address</h3>
+</div>
+
+{% endblock %}
